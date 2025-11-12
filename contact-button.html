@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nous Contacter - Soft Transports</title>
+    <style>
+        .contact-button-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            margin: 40px auto;
+            max-width: 600px;
+        }
+
+        .contact-button {
+            display: inline-block;
+            padding: 16px 40px;
+            background-color: #ffffff;
+            color: #667eea;
+            font-size: 18px;
+            font-weight: 600;
+            text-decoration: none;
+            border-radius: 50px;
+            border: none;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-button:hover {
+            background-color: #f0f0f0;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .contact-button:active {
+            transform: translateY(0);
+        }
+
+        .contact-text {
+            color: white;
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        .contact-text h3 {
+            margin: 0 0 10px 0;
+            font-size: 24px;
+        }
+
+        @media (max-width: 768px) {
+            .contact-button {
+                padding: 14px 30px;
+                font-size: 16px;
+            }
+
+            .contact-text h3 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="contact-button-container">
+        <div>
+            <div class="contact-text">
+                <h3>Des questions ?</h3>
+                <p>Contactez-nous directement pour obtenir un devis ou des informations sur nos services.</p>
+            </div>
+            <div style="text-align: center;">
+                <a href="mailto:soft.transports@gmail.com?subject=Demande%20d%27informations%20%E2%80%93%20Entreprise%20de%20d%C3%A9m%C3%A9nagement&body=Bonjour,%0A%0AJe%20souhaite%20obtenir%20des%20informations%20concernant%20vos%20services%20de%20d%C3%A9m%C3%A9nagement.%0A%0AVoici%20quelques%20d%C3%A9tails%20:%0A-%20Nom%20et%20pr%C3%A9nom%20:%0A-%20Adresse%20de%20d%C3%A9part%20:%0A-%20Adresse%20d%27arriv%C3%A9e%20:%0A-%20Date%20souhait%C3%A9e%20du%20d%C3%A9m%C3%A9nagement%20:%0A-%20Volume%20approximatif%20%C3%A0%20d%C3%A9m%C3%A9nager%20:%0A-%20Avez-vous%20besoin%20de%20cartons%20ou%20de%20mat%C3%A9riel%20d%27emballage%20%3F%20Oui%20/%20Non%0A-%20Souhaitez-vous%20un%20service%20de%20d%C3%A9montage%20et%20remontage%20de%20meubles%20%3F%20Oui%20/%20Non%0A%0AMerci%20de%20me%20transmettre%20un%20devis%20ou%20de%20me%20recontacter%20pour%20plus%20de%20d%C3%A9tails.%0A%0ACordialement,%0A%5BVotre%20nom%5D%0A%5BVotre%20num%C3%A9ro%20de%20t%C3%A9l%C3%A9phone%5D" class="contact-button">
+                    📧 Nous contacter
+                </a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
